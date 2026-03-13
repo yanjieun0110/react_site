@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/react_site/static/css/main.621d98d5.css",
+    "main.js": "/react_site/static/js/main.99a2f05b.js",
+    "static/js/453.97a59c9c.chunk.js": "/react_site/static/js/453.97a59c9c.chunk.js",
+    "static/media/chat_icon.png": "/react_site/static/media/chat_icon.bb18ec2175a4f17e0d5c.png",
+    "static/media/slick.svg": "/react_site/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/react_site/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/react_site/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/react_site/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/react_site/index.html",
+    "main.621d98d5.css.map": "/react_site/static/css/main.621d98d5.css.map",
+    "main.99a2f05b.js.map": "/react_site/static/js/main.99a2f05b.js.map",
+    "453.97a59c9c.chunk.js.map": "/react_site/static/js/453.97a59c9c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.621d98d5.css",
+    "static/js/main.99a2f05b.js"
+  ]
+}
